@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Buat Akun - SIMPEKA</title>
-
+    <title>Login - SIMPEKA</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -14,16 +12,12 @@
 
     <div class="login-container">
 
-        <!-- HEADER -->
+        <!-- Bagian Header Login -->
         <div class="login-brand">
 
-            <div class="logo-circle">
-                🔧
-            </div>
+            <div class="logo-circle">🔧</div>
 
-            <h1>
-                Lapor Fasilitas Kampus
-            </h1>
+            <h1>Lapor Fasilitas Kampus</h1>
 
             <p>
                 Universitas Sapta Mandiri — Unit Sarana &amp; Prasarana
@@ -32,188 +26,15 @@
         </div>
 
 
-        <!-- FORM PENDAFTARAN -->
+        <!-- Form Login -->
         <div class="login-card">
-
-            <h2>
-                Buat Akun Baru
-            </h2>
-
-            <p class="text-muted">
-                Isi data mahasiswa di bawah. Setelah daftar, kamu langsung
-                masuk dan bisa membuat laporan.
-            </p>
-
 
             <form onsubmit="loginUser(event)">
 
-                <!-- NAMA -->
+                <!-- Email -->
                 <div class="form-group">
 
-                    <label for="nama">
-                        Nama lengkap mahasiswa
-                    </label>
-
-                    <input
-                        type="text"
-                        id="nama"
-                        placeholder="Contoh: Siti Fatimah"
-                        required
-                    >
-
-                </div>
-
-
-                <!-- NIM DAN SEMESTER -->
-                <div class="form-row">
-
-                    <div class="form-group">
-
-                        <label for="nim">
-                            NIM
-                        </label>
-
-                        <input
-                            type="text"
-                            id="nim"
-                            placeholder="Contoh: 240111283"
-                            required
-                        >
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label for="semester">
-                            Semester
-                        </label>
-
-                        <select
-                            id="semester"
-                            required
-                        >
-
-                            <option value="">
-                                — Pilih —
-                            </option>
-
-                            <option value="1">
-                                Semester 1
-                            </option>
-
-                            <option value="2">
-                                Semester 2
-                            </option>
-
-                            <option value="3">
-                                Semester 3
-                            </option>
-
-                            <option value="4">
-                                Semester 4
-                            </option>
-
-                            <option value="5">
-                                Semester 5
-                            </option>
-
-                            <option value="6">
-                                Semester 6
-                            </option>
-
-                            <option value="7">
-                                Semester 7
-                            </option>
-
-                            <option value="8">
-                                Semester 8
-                            </option>
-
-                        </select>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PROGRAM STUDI -->
-                <div class="form-group">
-
-                    <label for="prodi">
-                        Program studi
-                    </label>
-
-                    <select
-                        id="prodi"
-                        required
-                    >
-
-                        <option value="">
-                            — Pilih program studi —
-                        </option>
-
-                        <option value="ilmu-komputer">
-                            Ilmu Komputer
-                        </option>
-
-                        <option value="pgsd">
-                            PGSD
-                        </option>
-
-                        <option value="lainnya">
-                            Program Studi Lainnya
-                        </option>
-
-                    </select>
-
-                </div>
-
-
-                <!-- FAKULTAS -->
-                <div class="form-group">
-
-                    <label for="fakultas">
-                        Fakultas
-                    </label>
-
-                    <input
-                        type="text"
-                        id="fakultas"
-                        placeholder="Contoh: Fakultas Sains dan Teknologi"
-                        required
-                    >
-
-                </div>
-
-
-                <!-- WHATSAPP -->
-                <div class="form-group">
-
-                    <label for="whatsapp">
-                        Nomor WhatsApp aktif
-                    </label>
-
-                    <input
-                        type="tel"
-                        id="whatsapp"
-                        placeholder="Contoh: 081234567890"
-                        required
-                    >
-
-                    <p class="form-help">
-                        Dipakai admin/teknisi untuk menghubungimu soal laporanmu.
-                    </p>
-
-                </div>
-
-
-                <!-- EMAIL -->
-                <div class="form-group">
-
-                    <label for="email">
-                        Email
-                    </label>
+                    <label for="email">Email</label>
 
                     <input
                         type="email"
@@ -222,15 +43,18 @@
                         required
                     >
 
+                    <p class="form-help">
+                        Bisa memakai email apa pun — Gmail, Yahoo,
+                        Outlook, atau email kampus.
+                    </p>
+
                 </div>
 
 
-                <!-- PASSWORD -->
+                <!-- Password -->
                 <div class="form-group">
 
-                    <label for="password">
-                        Kata sandi
-                    </label>
+                    <label for="password">Kata sandi</label>
 
                     <input
                         type="password"
@@ -242,24 +66,7 @@
                 </div>
 
 
-                <!-- KONFIRMASI PASSWORD -->
-                <div class="form-group">
-
-                    <label for="konfirmasiPassword">
-                        Konfirmasi kata sandi
-                    </label>
-
-                    <input
-                        type="password"
-                        id="konfirmasiPassword"
-                        placeholder="Ulangi kata sandi"
-                        required
-                    >
-
-                </div>
-
-
-                <!-- BUTTON -->
+                <!-- Tombol Masuk -->
                 <button type="submit" class="btn btn-primary full">
                     Masuk
                 </button>
@@ -267,21 +74,19 @@
             </form>
 
 
-            <!-- KEMBALI LOGIN -->
+            <!-- Daftar Akun -->
             <div class="register-link">
 
-                <span>
-                    Sudah punya akun?
-                </span>
+                <span>Belum punya akun?</span>
 
-                <a href="login.html">
-                    Masuk
+                <a href="daftar.html">
+                    Buat akun baru
                 </a>
 
             </div>
 
 
-            <!-- FOOTER -->
+            <!-- Footer -->
             <div class="login-footer">
 
                 <p>
@@ -299,6 +104,7 @@
     </div>
 
 
+    <!-- JavaScript -->
     <script src="js/script.js"></script>
 
 </body>
