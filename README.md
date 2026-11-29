@@ -1,8 +1,8 @@
-# SIPEKA - Sistem Pelaporan Kerusakan Fasilitas Kampus
+# SIMPEKA - Sistem Pelaporan Kerusakan Fasilitas Kampus
 
 ## Deskripsi
 
-SIPEKA merupakan sistem berbasis web yang dirancang untuk membantu proses pelaporan kerusakan fasilitas kampus.
+SIMPEKA merupakan sistem berbasis web yang dirancang untuk membantu proses pelaporan kerusakan fasilitas kampus.
 
 Sistem memungkinkan pengguna membuat laporan kerusakan, melihat nomor tiket, melacak status laporan, serta membantu admin dan teknisi dalam mengelola proses penanganan laporan.
 
