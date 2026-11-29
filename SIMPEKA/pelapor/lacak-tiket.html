@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Buat Laporan - SIPEKA</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            SIPEKA
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="beranda.html">
+                    🏠 Beranda
+                </a>
+            </li>
+
+            <li>
+                <a href="buat-laporan.html"
+                   class="active">
+                    📝 Buat Laporan
+                </a>
+            </li>
+
+            <li>
+                <a href="riwayat.html">
+                    📋 Riwayat
+                </a>
+            </li>
+
+            <li>
+                <a href="lacak-tiket.html">
+                    🎫 Lacak Tiket
+                </a>
+            </li>
+
+            <li>
+                <a href="notifikasi.html">
+                    🔔 Notifikasi
+                </a>
+            </li>
+
+            <li>
+                <a href="../login.html">
+                    🚪 Keluar
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <h1 class="page-title">
+            Buat Laporan Kerusakan
+        </h1>
+
+        <p class="page-description">
+            Isi data berikut untuk melaporkan kerusakan fasilitas kampus.
+        </p>
+
+        <div class="card">
+
+            <form onsubmit="buatLaporan(event)">
+
+                <div class="form-group">
+
+                    <label>
+                        Judul Kerusakan *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="judul"
+                        placeholder="Contoh: AC tidak dingin"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Kategori Fasilitas *
+                    </label>
+
+                    <select id="kategori" required>
+
+                        <option value="">
+                            Pilih kategori
+                        </option>
+
+                        <option value="AC">
+                            AC
+                        </option>
+
+                        <option value="Kursi">
+                            Kursi
+                        </option>
+
+                        <option value="Meja">
+                            Meja
+                        </option>
+
+                        <option value="Lampu">
+                            Lampu
+                        </option>
+
+                        <option value="Proyektor">
+                            Proyektor
+                        </option>
+
+                        <option value="Toilet">
+                            Toilet
+                        </option>
+
+                        <option value="Wi-Fi">
+                            Wi-Fi / Internet
+                        </option>
+
+                        <option value="Lainnya">
+                            Lainnya
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Lokasi *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="lokasi"
+                        placeholder="Contoh: Gedung B - Ruang 2.4"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Deskripsi Kerusakan
+                    </label>
+
+                    <textarea
+                        id="deskripsi"
+                        placeholder="Jelaskan kondisi fasilitas yang rusak"
+                    ></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Foto Kerusakan
+                    </label>
+
+                    <input
+                        type="file"
+                        id="foto"
+                        accept=".jpg,.jpeg,.png"
+                    >
+
+                    <small>
+                        Format JPG/PNG dengan ukuran maksimal 5 MB.
+                    </small>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    Kirim Laporan
+                </button>
+
+                <a
+                    href="beranda.html"
+                    class="btn btn-outline"
+                >
+                    Batal
+                </a>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
