@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lacak Tiket Teknisi - SIPEKA</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            SIPEKA TEKNISI
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="tugas-saya.html">
+                    🔧 Tugas Saya
+                </a>
+            </li>
+
+            <li>
+                <a href="lacak-tiket.html"
+                   class="active">
+                    🎫 Lacak Tiket
+                </a>
+            </li>
+
+            <li>
+                <a href="notifikasi.html">
+                    🔔 Notifikasi
+                </a>
+            </li>
+
+            <li>
+                <a href="../login.html">
+                    🚪 Keluar
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <h1 class="page-title">
+            Lacak Tiket
+        </h1>
+
+        <p class="page-description">
+            Cari laporan berdasarkan nomor tiket.
+        </p>
+
+        <div class="card">
+
+            <div class="form-group">
+
+                <label>
+                    Nomor Tiket
+                </label>
+
+                <input
+                    type="text"
+                    id="nomorTiket"
+                    placeholder="TKT-2026-0001"
+                >
+
+            </div>
+
+            <button
+                class="btn btn-primary"
+                onclick="lacakTiket()"
+            >
+                Lacak
+            </button>
+
+        </div>
+
+        <div id="hasilTiket"></div>
+
+    </main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

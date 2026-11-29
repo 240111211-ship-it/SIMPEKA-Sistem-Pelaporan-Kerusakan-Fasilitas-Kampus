@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beranda Pelapor - SIPEKA</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            SIPEKA
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="beranda.html" class="active">
+                    🏠 Beranda
+                </a>
+            </li>
+
+            <li>
+                <a href="buat-laporan.html">
+                    📝 Buat Laporan
+                </a>
+            </li>
+
+            <li>
+                <a href="riwayat.html">
+                    📋 Riwayat
+                </a>
+            </li>
+
+            <li>
+                <a href="lacak-tiket.html">
+                    🎫 Lacak Tiket
+                </a>
+            </li>
+
+            <li>
+                <a href="notifikasi.html">
+                    🔔 Notifikasi
+                </a>
+            </li>
+
+            <li>
+                <a href="../login.html"
+                   onclick="logout()">
+                    🚪 Keluar
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div>
+                <h1 class="page-title">
+                    Beranda Pelapor
+                </h1>
+
+                <p class="page-description">
+                    Selamat datang di SIPEKA.
+                </p>
+            </div>
+
+            <div class="user-info">
+                <span class="user-email"></span>
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Total Laporan</h3>
+                <div class="number" id="totalLaporan">
+                    0
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Laporan Aktif</h3>
+                <div class="number" id="laporanAktif">
+                    0
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Laporan Selesai</h3>
+                <div class="number" id="laporanSelesai">
+                    0
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Aksi Cepat</h3>
+
+                <a
+                    href="buat-laporan.html"
+                    class="btn btn-primary"
+                >
+                    + Buat Laporan
+                </a>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>
+                Cara Melaporkan Kerusakan
+            </h2>
+
+            <ol>
+                <li>
+                    Pilih menu <strong>Buat Laporan</strong>.
+                </li>
+
+                <li>
+                    Isi informasi fasilitas yang rusak.
+                </li>
+
+                <li>
+                    Upload foto kerusakan jika tersedia.
+                </li>
+
+                <li>
+                    Kirim laporan.
+                </li>
+
+                <li>
+                    Simpan nomor tiket untuk melacak laporan.
+                </li>
+            </ol>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

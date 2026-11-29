@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Admin - SIPEKA</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            SIPEKA ADMIN
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="dashboard.html"
+                   class="active">
+                    📊 Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="kelola-laporan.html">
+                    📋 Kelola Laporan
+                </a>
+            </li>
+
+            <li>
+                <a href="lacak-tiket.html">
+                    🎫 Lacak Tiket
+                </a>
+            </li>
+
+            <li>
+                <a href="notifikasi.html">
+                    🔔 Notifikasi
+                </a>
+            </li>
+
+            <li>
+                <a href="../login.html">
+                    🚪 Keluar
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div>
+
+                <h1 class="page-title">
+                    Dashboard Admin
+                </h1>
+
+                <p class="page-description">
+                    Ringkasan laporan kerusakan fasilitas kampus.
+                </p>
+
+            </div>
+
+            <div class="user-info">
+                Admin SIPEKA
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <h3>
+                    Total Laporan
+                </h3>
+
+                <div
+                    class="number"
+                    id="adminTotal">
+                    0
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+                    Menunggu Verifikasi
+                </h3>
+
+                <div
+                    class="number"
+                    id="adminTerkirim">
+                    0
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+                    Sedang Diproses
+                </h3>
+
+                <div
+                    class="number"
+                    id="adminProses">
+                    0
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+                    Selesai
+                </h3>
+
+                <div
+                    class="number"
+                    id="adminSelesai">
+                    0
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>
+                Informasi
+            </h2>
+
+            <p>
+                Gunakan menu Kelola Laporan untuk melakukan
+                verifikasi dan memperbarui status laporan.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
