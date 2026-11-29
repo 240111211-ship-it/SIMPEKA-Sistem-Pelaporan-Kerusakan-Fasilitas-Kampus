@@ -8,7 +8,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Buat Laporan - SIPEKA</title>
+    <title>Lacak Tiket - SIPEKA</title>
 
     <link rel="stylesheet"
           href="../css/style.css">
@@ -34,8 +34,7 @@
             </li>
 
             <li>
-                <a href="buat-laporan.html"
-                   class="active">
+                <a href="buat-laporan.html">
                     📝 Buat Laporan
                 </a>
             </li>
@@ -47,7 +46,8 @@
             </li>
 
             <li>
-                <a href="lacak-tiket.html">
+                <a href="lacak-tiket.html"
+                   class="active">
                     🎫 Lacak Tiket
                 </a>
             </li>
@@ -71,143 +71,39 @@
     <main class="main-content">
 
         <h1 class="page-title">
-            Buat Laporan Kerusakan
+            Lacak Tiket
         </h1>
 
         <p class="page-description">
-            Isi data berikut untuk melaporkan kerusakan fasilitas kampus.
+            Masukkan nomor tiket untuk melihat perkembangan laporan.
         </p>
 
         <div class="card">
 
-            <form onsubmit="buatLaporan(event)">
+            <div class="form-group">
 
-                <div class="form-group">
+                <label>
+                    Nomor Tiket
+                </label>
 
-                    <label>
-                        Judul Kerusakan *
-                    </label>
-
-                    <input
-                        type="text"
-                        id="judul"
-                        placeholder="Contoh: AC tidak dingin"
-                        required
-                    >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label>
-                        Kategori Fasilitas *
-                    </label>
-
-                    <select id="kategori" required>
-
-                        <option value="">
-                            Pilih kategori
-                        </option>
-
-                        <option value="AC">
-                            AC
-                        </option>
-
-                        <option value="Kursi">
-                            Kursi
-                        </option>
-
-                        <option value="Meja">
-                            Meja
-                        </option>
-
-                        <option value="Lampu">
-                            Lampu
-                        </option>
-
-                        <option value="Proyektor">
-                            Proyektor
-                        </option>
-
-                        <option value="Toilet">
-                            Toilet
-                        </option>
-
-                        <option value="Wi-Fi">
-                            Wi-Fi / Internet
-                        </option>
-
-                        <option value="Lainnya">
-                            Lainnya
-                        </option>
-
-                    </select>
-
-                </div>
-
-                <div class="form-group">
-
-                    <label>
-                        Lokasi *
-                    </label>
-
-                    <input
-                        type="text"
-                        id="lokasi"
-                        placeholder="Contoh: Gedung B - Ruang 2.4"
-                        required
-                    >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label>
-                        Deskripsi Kerusakan
-                    </label>
-
-                    <textarea
-                        id="deskripsi"
-                        placeholder="Jelaskan kondisi fasilitas yang rusak"
-                    ></textarea>
-
-                </div>
-
-                <div class="form-group">
-
-                    <label>
-                        Foto Kerusakan
-                    </label>
-
-                    <input
-                        type="file"
-                        id="foto"
-                        accept=".jpg,.jpeg,.png"
-                    >
-
-                    <small>
-                        Format JPG/PNG dengan ukuran maksimal 5 MB.
-                    </small>
-
-                </div>
-
-                <button
-                    type="submit"
-                    class="btn btn-primary"
+                <input
+                    type="text"
+                    id="nomorTiket"
+                    placeholder="Contoh: TKT-2026-0001"
                 >
-                    Kirim Laporan
-                </button>
 
-                <a
-                    href="beranda.html"
-                    class="btn btn-outline"
-                >
-                    Batal
-                </a>
+            </div>
 
-            </form>
+            <button
+                class="btn btn-primary"
+                onclick="lacakTiket()"
+            >
+                Lacak Laporan
+            </button>
 
         </div>
+
+        <div id="hasilTiket"></div>
 
     </main>
 
