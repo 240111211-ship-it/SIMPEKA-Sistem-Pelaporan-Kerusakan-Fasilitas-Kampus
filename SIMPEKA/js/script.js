@@ -1,628 +1,851 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-:root {
-    --primary: #174c66;
-    --primary-dark: #10394d;
-    --secondary: #e8f2f5;
-    --text: #26343d;
-    --muted: #6d7b83;
-    --background: #f5f8fa;
-    --white: #ffffff;
-    --border: #dce5e9;
-    --success: #238636;
-    --warning: #d97706;
-    --danger: #c62828;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--background);
-    color: var(--text);
-    line-height: 1.6;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button,
-input,
-textarea,
-select {
-    font-family: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-/* =========================
-   NAVBAR
-========================= */
-
-.navbar {
-    height: 70px;
-    background: var(--white);
-    border-bottom: 1px solid var(--border);
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 0 7%;
-}
-
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: var(--primary);
-}
-
-/* =========================
-   BUTTON
-========================= */
-
-.btn {
-    display: inline-block;
-    padding: 10px 20px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    text-align: center;
-}
-
-.btn-primary {
-    background: var(--primary);
-    color: white;
-}
-
-.btn-primary:hover {
-    background: var(--primary-dark);
-}
-
-.btn-outline {
-    background: white;
-    color: var(--primary);
-    border: 1px solid var(--primary);
-}
-
-.btn-danger {
-    background: var(--danger);
-    color: white;
-}
-
-.btn-success {
-    background: var(--success);
-    color: white;
-}
-
-.btn-warning {
-    background: var(--warning);
-    color: white;
-}
-
-.full {
-    width: 100%;
-}
-
-/* =========================
-   LANDING PAGE
-========================= */
-
-.landing {
-    background: #f7fafb;
-}
-
-.hero {
-    min-height: 550px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    gap: 60px;
-    padding: 70px 10%;
-}
-
-.hero-content {
-    max-width: 650px;
-}
-
-.badge {
-    display: inline-block;
-    background: var(--secondary);
-    color: var(--primary);
-    padding: 8px 14px;
-    border-radius: 20px;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-.hero h1 {
-    font-size: 44px;
-    line-height: 1.2;
-    margin: 20px 0;
-}
-
-.hero p {
-    color: var(--muted);
-    font-size: 17px;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 30px;
-}
-
-.hero-card {
-    width: 320px;
-    min-height: 300px;
-
-    background: white;
-    border-radius: 20px;
-
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-
-    text-align: center;
-    padding: 30px;
-}
-
-.icon-large {
-    font-size: 70px;
-    margin-bottom: 15px;
-}
-
-.features {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-
-    padding: 30px 10% 70px;
-}
-
-.feature-card {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    border: 1px solid var(--border);
-}
-
-.feature-card span {
-    font-size: 35px;
-}
-
-.feature-card h3 {
-    margin: 10px 0;
-}
-
-.feature-card p {
-    color: var(--muted);
-}
-
-/* =========================
-   LOGIN
-========================= */
-
-.login-page {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 30px;
-}
-
-.login-container {
-    width: 100%;
-    max-width: 430px;
-}
-
-.login-brand {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.logo-circle {
-    width: 55px;
-    height: 55px;
-
-    background: var(--primary);
-    color: white;
-
-    border-radius: 50%;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    margin: auto;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.login-brand h1 {
-    color: var(--primary);
-    margin-top: 10px;
-}
-
-.login-brand p {
-    color: var(--muted);
-}
-
-.login-card {
-    background: white;
-    padding: 35px;
-    border-radius: 15px;
-    border: 1px solid var(--border);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-}
-
-.login-card h2 {
-    margin-bottom: 5px;
-}
-
-.text-muted {
-    color: var(--muted);
-    margin-bottom: 25px;
-}
-
-.demo-account {
-    background: #f1f6f8;
-    border-radius: 8px;
-    padding: 12px;
-    margin-top: 20px;
-    font-size: 13px;
-    color: var(--muted);
-}
-
-.back-link {
-    display: block;
-    text-align: center;
-    margin-top: 20px;
-    color: var(--primary);
-}
-
-/* =========================
-   APP LAYOUT
-========================= */
-
-.app {
-    min-height: 100vh;
-    display: flex;
-}
-
-.sidebar {
-    width: 250px;
-    background: var(--primary);
-    color: white;
-    min-height: 100vh;
-    padding: 25px 15px;
-}
-
-.sidebar-logo {
-    font-size: 25px;
-    font-weight: bold;
-    padding: 0 15px 30px;
-}
-
-.sidebar-menu {
-    list-style: none;
-}
-
-.sidebar-menu li {
-    margin-bottom: 8px;
-}
-
-.sidebar-menu a {
-    display: block;
-    padding: 12px 15px;
-    border-radius: 8px;
-}
-
-.sidebar-menu a:hover,
-.sidebar-menu a.active {
-    background: rgba(255, 255, 255, 0.15);
-}
-
-.main-content {
-    flex: 1;
-    padding: 30px;
-}
-
-.topbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 30px;
-}
-
-.user-info {
-    color: var(--muted);
-}
-
-/* =========================
-   DASHBOARD
-========================= */
-
-.page-title {
-    margin-bottom: 5px;
-}
-
-.page-description {
-    color: var(--muted);
-    margin-bottom: 25px;
-}
-
-.stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    margin-bottom: 30px;
-}
-
-.stat-card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 22px;
-}
-
-.stat-card h3 {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.stat-card .number {
-    font-size: 30px;
-    font-weight: bold;
-    margin-top: 5px;
-}
-
-/* =========================
-   CARD
-========================= */
-
-.card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 25px;
-    margin-bottom: 25px;
-}
-
-.card h2 {
-    margin-bottom: 15px;
-}
-
-/* =========================
-   FORM
-========================= */
-
-.form-group {
-    margin-bottom: 18px;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 7px;
-    font-weight: bold;
-}
-
-input,
-textarea,
-select {
-    width: 100%;
-    padding: 11px 13px;
-    border: 1px solid #ccd7dc;
-    border-radius: 7px;
-    outline: none;
-    background: white;
-}
-
-input:focus,
-textarea:focus,
-select:focus {
-    border-color: var(--primary);
-}
-
-textarea {
-    min-height: 120px;
-    resize: vertical;
-}
-
-/* =========================
-   TABLE
-========================= */
-
-.table-wrapper {
-    overflow-x: auto;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th,
-td {
-    padding: 13px;
-    border-bottom: 1px solid var(--border);
-    text-align: left;
-}
-
-th {
-    background: #f5f8fa;
-}
-
-/* =========================
-   STATUS
-========================= */
-
-.status {
-    display: inline-block;
-    padding: 5px 10px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.status-terkirim {
-    background: #e8f1ff;
-    color: #2563eb;
-}
-
-.status-diverifikasi {
-    background: #e8f5e9;
-    color: #237a36;
-}
-
-.status-ditugaskan {
-    background: #fff4d6;
-    color: #a16207;
-}
-
-.status-diperbaiki {
-    background: #f3e8ff;
-    color: #7e22ce;
-}
-
-.status-selesai {
-    background: #dcfce7;
-    color: #15803d;
-}
-
-.status-ditolak {
-    background: #fee2e2;
-    color: #b91c1c;
-}
-
-/* =========================
-   TICKET
-========================= */
-
-.ticket-box {
-    background: var(--secondary);
-    border: 1px solid #cbdfe5;
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 20px;
-}
-
-.ticket-number {
-    font-size: 28px;
-    font-weight: bold;
-    color: var(--primary);
-}
-
-.timeline {
-    border-left: 3px solid var(--primary);
-    margin: 25px 0 25px 10px;
-    padding-left: 25px;
-}
-
-.timeline-item {
-    margin-bottom: 25px;
-    position: relative;
-}
-
-.timeline-item::before {
-    content: "";
-    width: 12px;
-    height: 12px;
-    background: var(--primary);
-    border-radius: 50%;
-    position: absolute;
-    left: -32px;
-    top: 7px;
-}
-
-/* =========================
-   ALERT
-========================= */
-
-.alert {
-    padding: 12px 15px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-}
-
-.alert-success {
-    background: #e7f7ec;
-    color: #176b2c;
-}
-
-.alert-danger {
-    background: #fde8e8;
-    color: #9b1c1c;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 900px) {
-    .hero {
-        flex-direction: column;
-        text-align: center;
+// ==========================================
+// DATA AWAL
+// ==========================================
+
+const defaultReports = [
+    {
+        id: 1,
+        tiket: "TKT-2026-0001",
+        judul: "AC tidak dingin",
+        kategori: "AC",
+        lokasi: "Gedung B - Ruang 2.4",
+        deskripsi: "AC tidak mengeluarkan udara dingin.",
+        status: "Terkirim",
+        pelapor: "Mahasiswa",
+        teknisi: "-"
+    },
+    {
+        id: 2,
+        tiket: "TKT-2026-0002",
+        judul: "Proyektor tidak menyala",
+        kategori: "Proyektor",
+        lokasi: "Gedung A - Ruang 1.2",
+        deskripsi: "Proyektor tidak dapat digunakan.",
+        status: "Dalam Perbaikan",
+        pelapor: "Mahasiswa",
+        teknisi: "Teknisi 1"
+    }
+];
+
+
+// ==========================================
+// LOCAL STORAGE
+// ==========================================
+
+function getReports() {
+    let reports = localStorage.getItem("sipekaReports");
+
+    if (!reports) {
+        localStorage.setItem(
+            "sipekaReports",
+            JSON.stringify(defaultReports)
+        );
+
+        return defaultReports;
     }
 
-    .hero-buttons {
-        justify-content: center;
+    return JSON.parse(reports);
+}
+
+
+function saveReports(reports) {
+    localStorage.setItem(
+        "sipekaReports",
+        JSON.stringify(reports)
+    );
+}
+
+
+// ==========================================
+// LOGIN
+// ==========================================
+
+function loginUser(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    if (email === "" || password === "") {
+        alert("Email dan kata sandi wajib diisi.");
+        return;
     }
 
-    .features {
-        grid-template-columns: 1fr;
+    alert("Login berhasil!");
+
+    window.location.href = "pelapor/beranda.html";
+}
+
+function daftarUser(event) {
+    event.preventDefault();
+
+    const nama = document.getElementById("nama").value;
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const konfirmasiPassword =
+        document.getElementById("konfirmasiPassword").value;
+
+    if (password !== konfirmasiPassword) {
+        alert("Konfirmasi kata sandi tidak sesuai.");
+        return;
     }
 
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
+    alert("Akun berhasil dibuat. Silakan masuk.");
 
-    .sidebar {
-        width: 210px;
+    window.location.href = "login.html";
+}
+// ==========================================
+// LOGOUT
+// ==========================================
+
+function logout() {
+    localStorage.removeItem("userEmail");
+    localStorage.removeItem("userRole");
+
+    window.location.href = "../login.html";
+}
+
+
+// ==========================================
+// FORMAT STATUS
+// ==========================================
+
+function getStatusClass(status) {
+    switch (status) {
+        case "Terkirim":
+            return "status-terkirim";
+
+        case "Diverifikasi":
+            return "status-diverifikasi";
+
+        case "Ditugaskan":
+            return "status-ditugaskan";
+
+        case "Dalam Perbaikan":
+            return "status-diperbaiki";
+
+        case "Selesai":
+            return "status-selesai";
+
+        case "Ditolak":
+            return "status-ditolak";
+
+        default:
+            return "status-terkirim";
     }
 }
 
-@media (max-width: 600px) {
-    .app {
-        display: block;
+
+// ==========================================
+// FORMAT STATUS HTML
+// ==========================================
+
+function statusBadge(status) {
+    return `
+        <span class="status ${getStatusClass(status)}">
+            ${status}
+        </span>
+    `;
+}
+
+
+// ==========================================
+// NOMOR TIKET
+// ==========================================
+
+function buatNomorTiket() {
+    const tahun = new Date().getFullYear();
+
+    const nomor =
+        Math.floor(Math.random() * 9000) + 1000;
+
+    return `TKT-${tahun}-${nomor}`;
+}
+
+
+// ==========================================
+// BUAT LAPORAN
+// ==========================================
+
+function buatLaporan(event) {
+    event.preventDefault();
+
+    const judul =
+        document.getElementById("judul").value;
+
+    const kategori =
+        document.getElementById("kategori").value;
+
+    const lokasi =
+        document.getElementById("lokasi").value;
+
+    const deskripsi =
+        document.getElementById("deskripsi").value;
+
+    const foto =
+        document.getElementById("foto").files[0];
+
+    if (
+        judul === "" ||
+        kategori === "" ||
+        lokasi === ""
+    ) {
+        alert("Isian wajib belum lengkap.");
+        return;
     }
 
-    .sidebar {
-        width: 100%;
-        min-height: auto;
+    if (foto) {
+
+        const maxSize = 5 * 1024 * 1024;
+
+        const allowedType = [
+            "image/jpeg",
+            "image/png"
+        ];
+
+        if (foto.size > maxSize) {
+            alert("Ukuran foto maksimal 5 MB.");
+            return;
+        }
+
+        if (!allowedType.includes(foto.type)) {
+            alert("Foto harus JPG atau PNG.");
+            return;
+        }
     }
 
-    .main-content {
-        padding: 20px;
+    const reports = getReports();
+
+    const laporanBaru = {
+        id: Date.now(),
+        tiket: buatNomorTiket(),
+        judul: judul,
+        kategori: kategori,
+        lokasi: lokasi,
+        deskripsi: deskripsi,
+        status: "Terkirim",
+        pelapor: localStorage.getItem("userEmail")
+            || "Mahasiswa",
+        teknisi: "-"
+    };
+
+    reports.push(laporanBaru);
+
+    saveReports(reports);
+
+    alert(
+        `Laporan berhasil dikirim.\nNomor tiket: ${laporanBaru.tiket}`
+    );
+
+    window.location.href = "riwayat.html";
+}
+
+
+// ==========================================
+// HITUNG STATUS
+// ==========================================
+
+function countStatus(status) {
+
+    const reports = getReports();
+
+    return reports.filter(
+        report => report.status === status
+    ).length;
+}
+
+
+// ==========================================
+// DASHBOARD PELAPOR
+// ==========================================
+
+function loadPelaporDashboard() {
+
+    const reports = getReports();
+
+    const total =
+        document.getElementById("totalLaporan");
+
+    const aktif =
+        document.getElementById("laporanAktif");
+
+    const selesai =
+        document.getElementById("laporanSelesai");
+
+    if (total) {
+        total.textContent = reports.length;
     }
 
-    .stats {
-        grid-template-columns: 1fr;
+    if (aktif) {
+        aktif.textContent =
+            reports.filter(
+                r =>
+                    r.status !== "Selesai" &&
+                    r.status !== "Ditolak"
+            ).length;
     }
 
-    .hero {
-        padding: 40px 20px;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero-card {
-        width: 100%;
-    }
-
-    .navbar {
-        padding: 0 20px;
+    if (selesai) {
+        selesai.textContent =
+            countStatus("Selesai");
     }
 }
+
+
+// ==========================================
+// RIWAYAT LAPORAN
+// ==========================================
+
+function loadRiwayat() {
+
+    const container =
+        document.getElementById("riwayatList");
+
+    if (!container) {
+        return;
+    }
+
+    const reports = getReports();
+
+    if (reports.length === 0) {
+
+        container.innerHTML = `
+            <div class="alert">
+                Belum ada laporan.
+            </div>
+        `;
+
+        return;
+    }
+
+    container.innerHTML = reports.map(report => {
+
+        return `
+            <div class="card">
+
+                <div style="display:flex; justify-content:space-between; gap:20px;">
+
+                    <div>
+                        <strong>${report.tiket}</strong>
+
+                        <h3>
+                            ${report.judul}
+                        </h3>
+
+                        <p>
+                            ${report.lokasi}
+                        </p>
+
+                        <p class="text-muted">
+                            ${report.deskripsi}
+                        </p>
+                    </div>
+
+                    <div>
+                        ${statusBadge(report.status)}
+                    </div>
+
+                </div>
+
+                <br>
+
+                <a
+                    href="lacak-tiket.html?tiket=${report.tiket}"
+                    class="btn btn-outline"
+                >
+                    Lihat Detail
+                </a>
+
+            </div>
+        `;
+
+    }).join("");
+}
+
+
+// ==========================================
+// LACAK TIKET
+// ==========================================
+
+function lacakTiket() {
+
+    const input =
+        document.getElementById("nomorTiket");
+
+    const result =
+        document.getElementById("hasilTiket");
+
+    if (!input || !result) {
+        return;
+    }
+
+    const nomor =
+        input.value.trim();
+
+    const reports =
+        getReports();
+
+    const report =
+        reports.find(
+            r => r.tiket === nomor
+        );
+
+    if (!report) {
+
+        result.innerHTML = `
+            <div class="alert alert-danger">
+                Nomor tiket tidak ditemukan.
+            </div>
+        `;
+
+        return;
+    }
+
+    result.innerHTML = `
+
+        <div class="ticket-box">
+
+            <div class="ticket-number">
+                ${report.tiket}
+            </div>
+
+            <h2>
+                ${report.judul}
+            </h2>
+
+            <p>
+                <strong>Lokasi:</strong>
+                ${report.lokasi}
+            </p>
+
+            <p>
+                <strong>Kategori:</strong>
+                ${report.kategori}
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                ${statusBadge(report.status)}
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <strong>Terkirim</strong>
+                <p>
+                    Laporan telah dikirim oleh pelapor.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <strong>Diverifikasi</strong>
+                <p>
+                    Laporan diperiksa oleh admin.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <strong>Ditugaskan</strong>
+                <p>
+                    Laporan diberikan kepada teknisi.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <strong>Dalam Perbaikan</strong>
+                <p>
+                    Teknisi sedang menangani kerusakan.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <strong>Selesai</strong>
+                <p>
+                    Perbaikan telah selesai dilakukan.
+                </p>
+            </div>
+
+        </div>
+    `;
+}
+
+
+// ==========================================
+// DASHBOARD ADMIN
+// ==========================================
+
+function loadAdminDashboard() {
+
+    const reports = getReports();
+
+    const total =
+        document.getElementById("adminTotal");
+
+    const terkirim =
+        document.getElementById("adminTerkirim");
+
+    const proses =
+        document.getElementById("adminProses");
+
+    const selesai =
+        document.getElementById("adminSelesai");
+
+    if (total) {
+        total.textContent = reports.length;
+    }
+
+    if (terkirim) {
+        terkirim.textContent =
+            countStatus("Terkirim");
+    }
+
+    if (proses) {
+        proses.textContent =
+            reports.filter(
+                r =>
+                    r.status === "Diverifikasi" ||
+                    r.status === "Ditugaskan" ||
+                    r.status === "Dalam Perbaikan"
+            ).length;
+    }
+
+    if (selesai) {
+        selesai.textContent =
+            countStatus("Selesai");
+    }
+}
+
+
+// ==========================================
+// KELOLA LAPORAN ADMIN
+// ==========================================
+
+function loadAdminReports() {
+
+    const tbody =
+        document.getElementById("adminReportTable");
+
+    if (!tbody) {
+        return;
+    }
+
+    const reports =
+        getReports();
+
+    tbody.innerHTML = reports.map(report => {
+
+        return `
+            <tr>
+
+                <td>
+                    ${report.tiket}
+                </td>
+
+                <td>
+                    ${report.judul}
+                </td>
+
+                <td>
+                    ${report.kategori}
+                </td>
+
+                <td>
+                    ${report.lokasi}
+                </td>
+
+                <td>
+                    ${statusBadge(report.status)}
+                </td>
+
+                <td>
+
+                    <select
+                        onchange="ubahStatus(${report.id}, this.value)"
+                    >
+
+                        <option
+                            ${report.status === "Terkirim" ? "selected" : ""}
+                        >
+                            Terkirim
+                        </option>
+
+                        <option
+                            ${report.status === "Diverifikasi" ? "selected" : ""}
+                        >
+                            Diverifikasi
+                        </option>
+
+                        <option
+                            ${report.status === "Ditugaskan" ? "selected" : ""}
+                        >
+                            Ditugaskan
+                        </option>
+
+                        <option
+                            ${report.status === "Dalam Perbaikan" ? "selected" : ""}
+                        >
+                            Dalam Perbaikan
+                        </option>
+
+                        <option
+                            ${report.status === "Selesai" ? "selected" : ""}
+                        >
+                            Selesai
+                        </option>
+
+                        <option
+                            ${report.status === "Ditolak" ? "selected" : ""}
+                        >
+                            Ditolak
+                        </option>
+
+                    </select>
+
+                </td>
+
+            </tr>
+        `;
+
+    }).join("");
+}
+
+
+// ==========================================
+// UBAH STATUS
+// ==========================================
+
+function ubahStatus(id, statusBaru) {
+
+    const reports =
+        getReports();
+
+    const report =
+        reports.find(
+            r => r.id === id
+        );
+
+    if (!report) {
+        return;
+    }
+
+    report.status =
+        statusBaru;
+
+    saveReports(reports);
+
+    alert(
+        `Status ${report.tiket} berhasil diubah menjadi ${statusBaru}.`
+    );
+
+    loadAdminReports();
+}
+
+
+// ==========================================
+// TEKNISI
+// ==========================================
+
+function loadTeknisiTasks() {
+
+    const container =
+        document.getElementById("tugasTeknisi");
+
+    if (!container) {
+        return;
+    }
+
+    const reports =
+        getReports();
+
+    const tasks =
+        reports.filter(
+            r =>
+                r.status === "Ditugaskan" ||
+                r.status === "Dalam Perbaikan"
+        );
+
+    if (tasks.length === 0) {
+
+        container.innerHTML = `
+            <div class="alert">
+                Tidak ada tugas yang perlu dikerjakan.
+            </div>
+        `;
+
+        return;
+    }
+
+    container.innerHTML =
+        tasks.map(report => {
+
+            return `
+
+                <div class="card">
+
+                    <div style="
+                        display:flex;
+                        justify-content:space-between;
+                        gap:20px;
+                    ">
+
+                        <div>
+
+                            <strong>
+                                ${report.tiket}
+                            </strong>
+
+                            <h2>
+                                ${report.judul}
+                            </h2>
+
+                            <p>
+                                Lokasi:
+                                ${report.lokasi}
+                            </p>
+
+                            <p>
+                                Kategori:
+                                ${report.kategori}
+                            </p>
+
+                            <p>
+                                ${report.deskripsi}
+                            </p>
+
+                        </div>
+
+                        <div>
+                            ${statusBadge(report.status)}
+                        </div>
+
+                    </div>
+
+                    <br>
+
+                    <button
+                        class="btn btn-warning"
+                        onclick="teknisiMulai(${report.id})"
+                    >
+                        Mulai Perbaikan
+                    </button>
+
+                    <button
+                        class="btn btn-success"
+                        onclick="teknisiSelesai(${report.id})"
+                    >
+                        Tandai Selesai
+                    </button>
+
+                </div>
+            `;
+
+        }).join("");
+}
+
+
+// ==========================================
+// TEKNISI MULAI
+// ==========================================
+
+function teknisiMulai(id) {
+
+    const reports =
+        getReports();
+
+    const report =
+        reports.find(
+            r => r.id === id
+        );
+
+    if (!report) {
+        return;
+    }
+
+    report.status =
+        "Dalam Perbaikan";
+
+    saveReports(reports);
+
+    alert(
+        `${report.tiket} sedang dalam perbaikan.`
+    );
+
+    loadTeknisiTasks();
+}
+
+
+// ==========================================
+// TEKNISI SELESAI
+// ==========================================
+
+function teknisiSelesai(id) {
+
+    const reports =
+        getReports();
+
+    const report =
+        reports.find(
+            r => r.id === id
+        );
+
+    if (!report) {
+        return;
+    }
+
+    report.status =
+        "Selesai";
+
+    saveReports(reports);
+
+    alert(
+        `${report.tiket} telah selesai diperbaiki.`
+    );
+
+    loadTeknisiTasks();
+}
+
+
+// ==========================================
+// TAMPILKAN EMAIL
+// ==========================================
+
+function tampilkanUser() {
+
+    const elements =
+        document.querySelectorAll(".user-email");
+
+    const email =
+        localStorage.getItem("userEmail")
+        || "Pengguna";
+
+    elements.forEach(
+        element => {
+            element.textContent = email;
+        }
+    );
+}
+
+
+// ==========================================
+// JALANKAN SAAT HALAMAN DIBUKA
+// ==========================================
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        loadPelaporDashboard();
+
+        loadRiwayat();
+
+        loadAdminDashboard();
+
+        loadAdminReports();
+
+        loadTeknisiTasks();
+
+        tampilkanUser();
+    }
+);
